@@ -2,11 +2,11 @@
 // Keep all credentials in Netlify Environment Variables. Never hardcode secrets here.
 
 const env = (name) => (process.env[name] || '').trim();
-const SUPABASE_URL = env('SUPABASE_URL').replace(/\/$/, '');
-const SUPABASE_KEY = env('SUPABASE_SERVICE_ROLE_KEY');
-const BOT_TOKEN = env('TELEGRAM_BOT_TOKEN');
-const WEBHOOK_SECRET = env('TELEGRAM_WEBHOOK_SECRET');
-const OWNER_IDS = env('ADMIN_TELEGRAM_IDS').split(',').map(x => x.trim()).filter(Boolean);
+const SUPABASE_URL = env('https://yglmwqhbnwdudvnvzohz.supabase.co/rest/v1/').replace(/\/$/, '');
+const SUPABASE_KEY = env('sb_secret_splPlznGtXylCs3chvK_Iw_Ax22qzy');
+const BOT_TOKEN = env('9084411313:AAEvbJm5R0jcd1m2cbZz0GP9QEuiH2qt8OU');
+const WEBHOOK_SECRET = env('ZenfixWebhook_2026_A7x9Kp82');
+const OWNER_IDS = env('8554265045').split(',').map(x => x.trim()).filter(Boolean);
 
 const json = (status, body = {}) => new Response(JSON.stringify(body), {
   status, headers: { 'content-type': 'application/json' },
